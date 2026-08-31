@@ -9,19 +9,19 @@ services:
     autoDeploy: true
     envVars:
       - key: RENDER_APP_NAME
-        value: "Jarvis"
+        value: "jarvis"
       - key: RENDER_API
-        value: "rnd_0z0ahsuIbQW9MoZ8PBEOVYWgbWrz"
+        value: "rnd_DNfdeN8qZ3SLoG1mZwACpG0SZHfa"
       - key: SESSION_ID
-        value: "Jarvis_z98v_81xy_6117_5308_0505_4v55_2x8u_w647"
+        value: "Jarvis_1vy2_44v0_18u8_1vv4_v461_w117_uv0z_7x4w02:19 PM"
       - key: DATABASE_URL
-        value: "postgresql://puja_roy_user:DIEe6RPuGfeWgHJzofnBOGDSRfyIyaYO@dpg-d97n8t58nd3s73e3dgr0-a.oregon-postgres.render.com/puja_roy"
+        value: "postgresql://spandan12_user:I9hSCu9q6KBmPNCKbH6xD3wWzkJU0rUR@dpg-da81b4p5efls73euds7g-a.oregon-postgres.render.com/spandan12"
       - key: HANDLER
-        value: "!"
+        value: "."
       - key: WORK_TYPE
-        value: "private"
+        value: "public"
       - key: ERROR_MSG
-        value: "true"
+        value: "false"
       - key: BOT_INFO
         value: "ᴊᴀʀᴠɪꜱ;ʟᴏᴋɪ-xᴇʀ;https://graph.org/file/f23f574f13baaf790f250.jpg"
       - key: AUDIO_DATA
@@ -31,11 +31,11 @@ services:
       - key: STICKER_PACKNAME
         value: "ᴃ𝗍／𝗐𝗈𝗋𝗅𝗗𐌌ꙮ⍆ꕶ🌟🐊❳"
       - key: SUDO
-        value: "917025673121"
+        value: "919083992123"
       - key: WARN_COUNT
-        value: "3"
+        value: "1"
       - key: ALLWAYS_ONLINE
-        value: "false"
+        value: "true"
       - key: READ_MSG
         value: "false"
       - key: SAVE_STATUS
