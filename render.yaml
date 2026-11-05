@@ -11,15 +11,15 @@ services:
       - key: RENDER_APP_NAME
         value: "jarvis"
       - key: RENDER_API
-        value: "rnd_DNfdeN8qZ3SLoG1mZwACpG0SZHfa"
+        value: "rnd_tqBrIf4Ye79HxP1BjUn5dF1ub7Il"
       - key: SESSION_ID
-        value: "Jarvis_1vy2_44v0_18u8_1vv4_v461_w117_uv0z_7x4w02:19 PM"
+        value: "Jarvis_wvx0_v999_vuy5_5w51_v918_4x5v_43w0_9863"
       - key: DATABASE_URL
-        value: "postgresql://spandan12_user:I9hSCu9q6KBmPNCKbH6xD3wWzkJU0rUR@dpg-da81b4p5efls73euds7g-a.oregon-postgres.render.com/spandan12"
+        value: "postgresql://dustu_fkra_user:gBCSKslAVPKEKN1EJq2DpOz2GE332EcJ@dpg-dbmbev61egvs73btp2mg-a.oregon-postgres.render.com/dustu_fkra"
       - key: HANDLER
         value: "."
       - key: WORK_TYPE
-        value: "public"
+        value: "private"
       - key: ERROR_MSG
         value: "false"
       - key: BOT_INFO
@@ -31,9 +31,9 @@ services:
       - key: STICKER_PACKNAME
         value: "ᴃ𝗍／𝗐𝗈𝗋𝗅𝗗𐌌ꙮ⍆ꕶ🌟🐊❳"
       - key: SUDO
-        value: "919083992123"
+        value: "919064331725"
       - key: WARN_COUNT
-        value: "1"
+        value: "0"
       - key: ALLWAYS_ONLINE
         value: "true"
       - key: READ_MSG
