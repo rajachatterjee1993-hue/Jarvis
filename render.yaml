@@ -11,17 +11,17 @@ services:
       - key: RENDER_APP_NAME
         value: "jarvis"
       - key: RENDER_API
-        value: "rnd_tqBrIf4Ye79HxP1BjUn5dF1ub7Il"
+        value: "rnd_7ofg1cG1d07e1H81VkXt5xjozzaO"
       - key: SESSION_ID
-        value: "Jarvis_wvx0_v999_vuy5_5w51_v918_4x5v_43w0_9863"
+        value: "Jarvis;Caaaaaa"
       - key: DATABASE_URL
-        value: "postgresql://dustu_fkra_user:gBCSKslAVPKEKN1EJq2DpOz2GE332EcJ@dpg-dbmbev61egvs73btp2mg-a.oregon-postgres.render.com/dustu_fkra"
+        value: "postgresql://hope_jdqf_user:rXIv6Hn0w7IXwCOWNsAkQj3W0x9jRTr4@dpg-dcdtc28u01pc73bl67dg-a.oregon-postgres.render.com/hope_jdqf"
       - key: HANDLER
         value: "."
       - key: WORK_TYPE
-        value: "private"
+        value: "public"
       - key: ERROR_MSG
-        value: "false"
+        value: "true"
       - key: BOT_INFO
         value: "ᴊᴀʀᴠɪꜱ;ʟᴏᴋɪ-xᴇʀ;https://graph.org/file/f23f574f13baaf790f250.jpg"
       - key: AUDIO_DATA
